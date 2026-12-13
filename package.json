@@ -1,0 +1,15 @@
+{
+  "name": "projet3-devops-ci-cd-sepolia",
+  "version": "1.0.0",
+  "description": "Projet 3 - Automatisation des tests et du déploiement Sepolia avec Hardhat et GitHub Actions",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.10"
+  }
+}
